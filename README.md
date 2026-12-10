@@ -1,5 +1,7 @@
 # Complete Characterization of Extremal Primitive Nonnegative Tensors (`FORM-21168`, Question 4.1)
 
+[![unsolved-science PR #4898](https://img.shields.io/badge/unsolved--science-PR%20%234898-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4898)
+
 This repository contains a complete, machine-verified resolution of **Question 4.1** from:
 
 > Pingzhi Yuan, Zilong He, and Lihua You, *"New result and some open problems on the primitive degree of nonnegative tensors"*, `arXiv:1408.3457` (2014).
