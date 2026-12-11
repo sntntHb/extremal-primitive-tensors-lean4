@@ -1,0 +1,23 @@
+{
+  "title": "Complete Characterization of Extremal Primitive Nonnegative Tensors (FORM-21168, Question 4.1)",
+  "description": "Pure Lean 4 (Init-only) characterization of all nonnegative primitive tensors of order m >= 2, dimension n >= 2 attaining maximal primitive degree (n-1)^2 + 1 (Question 4.1 of Yuan-He-You arXiv:1408.3457 / FORM-21168)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1408.3457",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}

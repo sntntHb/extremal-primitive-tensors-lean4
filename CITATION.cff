@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Complete Characterization of Extremal Primitive Nonnegative Tensors (FORM-21168, Question 4.1)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/extremal-primitive-tensors-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"

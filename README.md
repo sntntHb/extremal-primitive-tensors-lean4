@@ -1,6 +1,7 @@
 # Complete Characterization of Extremal Primitive Nonnegative Tensors (`FORM-21168`, Question 4.1)
 
 [![unsolved-science PR #4898](https://img.shields.io/badge/unsolved--science-PR%20%234898-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4898)
+[![Verify Lean 4](https://github.com/sntntHb/extremal-primitive-tensors-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/extremal-primitive-tensors-lean4/actions/workflows/verify.yml)
 
 This repository contains a complete, machine-verified resolution of **Question 4.1** from:
 
