@@ -8,3 +8,11 @@ repository-code: "https://github.com/sntntHb/extremal-primitive-tensors-lean4"
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-11"
+doi: "10.5281/zenodo.25075930"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25075930"
+    description: "Zenodo archive for v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25075929"
+    description: "Zenodo concept DOI (all versions)"
